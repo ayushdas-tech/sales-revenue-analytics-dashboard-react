@@ -1,5 +1,8 @@
 # Sales & Revenue Analytics Dashboard (React)
 
+- **Live Demo:** https://sales-revenue-analytics-react.netlify.app
+- **GitHub Repository:** https://github.com/ayushdas-tech/sales-revenue-analytics-dashboard-react
+
 An interactive, responsive executive sales analytics dashboard built with **React 18**, **Vite**, **Chart.js**, and **PapaParse**. It loads order transaction data (`public/sales_data.csv`, 01 Jan 2026 – 26 Aug 2026) and transforms it into real-time KPIs, six interactive visualizations, and a searchable, sortable, paginated transactions table.
 
 ## Features
