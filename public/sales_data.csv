@@ -1,0 +1,451 @@
+Order ID,Order Date,Customer,Product,Category,City,State,Region,Quantity,Sales,Profit
+ORD-2026-1017,2026-01-01,Shaurya Shetty,W for Woman Floral Festive Anarkali,Fashion,Bengaluru,Karnataka,South,4,9664,4229
+ORD-2026-1157,2026-01-01,Shaurya Shetty,OnePlus 12 5G (256GB),Electronics,Indore,Madhya Pradesh,Central,1,63317,10924
+ORD-2026-1393,2026-01-01,Neha Hegde,Strauss Anti-Skid Yoga Mat 6mm,Sports,Chennai,Tamil Nadu,South,1,996,386
+ORD-2026-1123,2026-01-03,Avani Deshmukh,Strauss Anti-Skid Yoga Mat 6mm,Sports,New Delhi,Delhi,North,4,3892,1547
+ORD-2026-1236,2026-01-03,Riya Kulkarni,Men Slim Fit Cotton Kurta,Fashion,Jaipur,Rajasthan,North,1,1275,552
+ORD-2026-1211,2026-01-04,Vihaan Patel,Allen Solly Men Formal Cotton Shirt,Fashion,Bhubaneswar,Odisha,East,4,6908,2685
+ORD-2026-1366,2026-01-04,Anika Bansal,Men Slim Fit Cotton Kurta,Fashion,Indore,Madhya Pradesh,Central,1,1268,535
+ORD-2026-1396,2026-01-04,Anika Mehta,Tata Salt Vacuum Evaporated (1kg pk of 4),Grocery,Mumbai,Maharashtra,West,1,114,22
+ORD-2026-1225,2026-01-05,Vihaan Patel,Daawat Rozana Super Basmati Rice (5kg),Grocery,Jaipur,Rajasthan,North,1,483,94
+ORD-2026-1078,2026-01-06,Neha Banerjee,Levi's Men 511 Slim Fit Jeans,Fashion,Bengaluru,Karnataka,South,1,2856,1034
+ORD-2026-1274,2026-01-06,Aayush Ghosh,Bajaj Rex 750W Mixer Grinder (3 Jars),Home Appliances,Patna,Bihar,East,1,3177,995
+ORD-2026-1108,2026-01-07,Navya Goyal,Prestige Induction Cooktop 2000W,Home Appliances,Chennai,Tamil Nadu,South,1,2797,776
+ORD-2026-1043,2026-01-08,Ira Bhatia,Women Pure Silk Kanjeevaram Saree,Fashion,Hyderabad,Telangana,South,1,4953,1904
+ORD-2026-1058,2026-01-08,Aarav Sharma,Samsung Galaxy S24 5G,Electronics,Ahmedabad,Gujarat,West,1,77322,11668
+ORD-2026-1083,2026-01-08,Tanvi Menon,Women Pure Silk Kanjeevaram Saree,Fashion,Bengaluru,Karnataka,South,1,5141,1941
+ORD-2026-1096,2026-01-08,Vikram Mishra,Women Pure Silk Kanjeevaram Saree,Fashion,Bengaluru,Karnataka,South,2,10328,4311
+ORD-2026-1400,2026-01-08,Pari Bansal,Samsung Galaxy S24 5G,Electronics,Kolkata,West Bengal,East,1,76403,9340
+ORD-2026-1371,2026-01-09,Kavya Sen,Nivia Storm Football Size 5,Sports,Chennai,Tamil Nadu,South,1,880,284
+ORD-2026-1038,2026-01-10,Aayush Ghosh,Strauss Anti-Skid Yoga Mat 6mm,Sports,Guwahati,Assam,East,2,2014,797
+ORD-2026-1072,2026-01-10,Anika Bansal,Dabur 100% Pure Honey (1kg),Grocery,New Delhi,Delhi,North,1,432,115
+ORD-2026-1369,2026-01-10,Advaith Sen,Daawat Rozana Super Basmati Rice (5kg),Grocery,New Delhi,Delhi,North,3,1467,361
+ORD-2026-1018,2026-01-12,Aayush Menon,Daawat Rozana Super Basmati Rice (5kg),Grocery,Bengaluru,Karnataka,South,2,1008,201
+ORD-2026-1076,2026-01-12,Deepak Kumar,boAt Rockerz 450 Bluetooth Headphone,Electronics,Chennai,Tamil Nadu,South,5,7740,2782
+ORD-2026-1331,2026-01-13,Pooja Choudhury,Realme Pad 2 11.5-inch Tablet,Electronics,Bengaluru,Karnataka,South,3,56031,10549
+ORD-2026-1433,2026-01-13,Saanvi Agarwal,Men Slim Fit Cotton Kurta,Fashion,Hyderabad,Telangana,South,1,1314,580
+ORD-2026-1438,2026-01-13,Aditya Gupta,Prestige Induction Cooktop 2000W,Home Appliances,Kolkata,West Bengal,East,1,2652,822
+ORD-2026-1415,2026-01-14,Shreya Mukherjee,Realme Pad 2 11.5-inch Tablet,Electronics,Jaipur,Rajasthan,North,2,36286,7023
+ORD-2026-1040,2026-01-15,Aayush Ghosh,Aashirvaad Shudh Chakki Atta (10kg),Grocery,Mumbai,Maharashtra,West,3,1311,249
+ORD-2026-1207,2026-01-15,Pari Bansal,Women Pure Silk Kanjeevaram Saree,Fashion,Mumbai,Maharashtra,West,3,14514,5804
+ORD-2026-1289,2026-01-16,Priya Dutta,Allen Solly Men Formal Cotton Shirt,Fashion,Ahmedabad,Gujarat,West,1,1677,627
+ORD-2026-1367,2026-01-16,Dhruv Bose,Wildcraft Casual Backpack 30L,Fashion,Hyderabad,Telangana,South,1,1964,790
+ORD-2026-1395,2026-01-16,Anika Mehta,Apple iPhone 15 (128GB),Electronics,Bengaluru,Karnataka,South,1,74049,9583
+ORD-2026-1261,2026-01-17,Myra Agarwal,WOW Skin Science Apple Cider Shampoo 300ml,Beauty,Kolkata,West Bengal,East,1,440,198
+ORD-2026-1285,2026-01-17,Neha Banerjee,Forest Essentials Facial Cleanser Mashobra Honey,Beauty,Kolkata,West Bengal,East,1,1474,686
+ORD-2026-1310,2026-01-18,Diya Patil,Havells Stealth Air 1200mm Ceiling Fan,Home Appliances,Mumbai,Maharashtra,West,1,4846,1210
+ORD-2026-1223,2026-01-19,Vikram Mishra,Yonex Muscle Power 29 Badminton Racket,Sports,Bengaluru,Karnataka,South,1,2571,787
+ORD-2026-1224,2026-01-19,Ananya Kapoor,Kent Grand RO Water Purifier 8L,Home Appliances,Chennai,Tamil Nadu,South,1,15112,3829
+ORD-2026-1304,2026-01-19,Ishaan Iyer,WOW Skin Science Apple Cider Shampoo 300ml,Beauty,Bhubaneswar,Odisha,East,4,1780,748
+ORD-2026-1258,2026-01-20,Tanvi Ghosh,Kent Grand RO Water Purifier 8L,Home Appliances,Ahmedabad,Gujarat,West,4,58972,13090
+ORD-2026-1278,2026-01-20,Sai Singh,Wildcraft Casual Backpack 30L,Fashion,Bhubaneswar,Odisha,East,1,1949,758
+ORD-2026-1201,2026-01-21,Advik Hebbar,Minimalist 10% Niacinamide Face Serum 30ml,Beauty,Mumbai,Maharashtra,West,1,577,249
+ORD-2026-1111,2026-01-22,Pooja Choudhury,LG 260L Double Door Refrigerator,Home Appliances,Kolkata,West Bengal,East,1,27215,6482
+ORD-2026-1227,2026-01-22,Navya Goyal,IFB 7kg Front Load Washing Machine,Home Appliances,Kolkata,West Bengal,East,2,58784,10405
+ORD-2026-1425,2026-01-22,Kavya Pillai,Nivia Storm Football Size 5,Sports,New Delhi,Delhi,North,1,875,318
+ORD-2026-1200,2026-01-23,Sai Singh,Forest Essentials Facial Cleanser Mashobra Honey,Beauty,Kolkata,West Bengal,East,1,1523,702
+ORD-2026-1361,2026-01-23,Sanjay Patel,Minimalist 10% Niacinamide Face Serum 30ml,Beauty,Patna,Bihar,East,2,1188,502
+ORD-2026-1374,2026-01-23,Kabir Choudhury,Philips Air Fryer 4.1L (1400W),Home Appliances,Hyderabad,Telangana,South,1,6755,2078
+ORD-2026-1144,2026-01-24,Avani Deshmukh,Zebronics Soundbar 160W with Subwoofer,Electronics,New Delhi,Delhi,North,1,4676,1386
+ORD-2026-1309,2026-01-24,Pooja Choudhury,Cockatoo Hex Dumbbells 5kg Pair,Sports,Patna,Bihar,East,1,1734,570
+ORD-2026-1449,2026-01-24,Rahul Gupta,Dell Inspiron 15 Core i5 Laptop,Electronics,Pune,Maharashtra,West,1,52253,10615
+ORD-2026-1037,2026-01-25,Atharv Hegde,Cadbury Celebrations Premium Box (500g),Grocery,Hyderabad,Telangana,South,5,1930,558
+ORD-2026-1074,2026-01-25,Shaurya Mukherjee,boAt Rockerz 450 Bluetooth Headphone,Electronics,Mumbai,Maharashtra,West,4,5856,2110
+ORD-2026-1175,2026-01-25,Sai Singh,Kent Grand RO Water Purifier 8L,Home Appliances,Patna,Bihar,East,3,45657,11526
+ORD-2026-1100,2026-01-26,Kabir Sengupta,WOW Skin Science Apple Cider Shampoo 300ml,Beauty,Ahmedabad,Gujarat,West,1,452,187
+ORD-2026-1303,2026-01-26,Meera Hebbar,Dabur 100% Pure Honey (1kg),Grocery,Ahmedabad,Gujarat,West,2,828,231
+ORD-2026-1034,2026-01-28,Sunil Sharma,Tata Salt Vacuum Evaporated (1kg pk of 4),Grocery,Lucknow,Uttar Pradesh,North,1,113,26
+ORD-2026-1101,2026-01-28,Karan Kulkarni,Bajaj Rex 750W Mixer Grinder (3 Jars),Home Appliances,Kolkata,West Bengal,East,3,9951,3252
+ORD-2026-1138,2026-01-28,Saanvi Agarwal,Samsung Galaxy S24 5G,Electronics,Lucknow,Uttar Pradesh,North,1,74361,13374
+ORD-2026-1356,2026-01-28,Advaith Sen,Bajaj Rex 750W Mixer Grinder (3 Jars),Home Appliances,Kolkata,West Bengal,East,1,3171,954
+ORD-2026-1372,2026-01-30,Avani Kapoor,OnePlus 12 5G (256GB),Electronics,Bhubaneswar,Odisha,East,2,135110,24997
+ORD-2026-1001,2026-01-31,Shaurya Shetty,Kent Grand RO Water Purifier 8L,Home Appliances,Ahmedabad,Gujarat,West,2,31086,8488
+ORD-2026-1189,2026-01-31,Sunil Sharma,Cadbury Celebrations Premium Box (500g),Grocery,Kolkata,West Bengal,East,3,1101,319
+ORD-2026-1209,2026-01-31,Meera Chatterjee,Allen Solly Men Formal Cotton Shirt,Fashion,Bengaluru,Karnataka,South,5,8635,3390
+ORD-2026-1325,2026-01-31,Diya Patil,Apple iPhone 15 (128GB),Electronics,Guwahati,Assam,East,1,71454,9041
+ORD-2026-1421,2026-01-31,Kabir Choudhury,Levi's Men 511 Slim Fit Jeans,Fashion,Pune,Maharashtra,West,1,2770,1077
+ORD-2026-1180,2026-02-01,Vivaan Verma,IFB 7kg Front Load Washing Machine,Home Appliances,Bengaluru,Karnataka,South,1,30339,5664
+ORD-2026-1181,2026-02-01,Myra Agarwal,Zebronics Soundbar 160W with Subwoofer,Electronics,Bhubaneswar,Odisha,East,1,4461,1419
+ORD-2026-1382,2026-02-01,Aayush Ghosh,Cockatoo Hex Dumbbells 5kg Pair,Sports,Chennai,Tamil Nadu,South,1,1735,558
+ORD-2026-1192,2026-02-02,Neha Banerjee,Philips Air Fryer 4.1L (1400W),Home Appliances,Patna,Bihar,East,1,6819,2099
+ORD-2026-1344,2026-02-02,Aadhya Pawar,Tata Salt Vacuum Evaporated (1kg pk of 4),Grocery,Bhubaneswar,Odisha,East,1,114,23
+ORD-2026-1413,2026-02-02,Meera Chatterjee,OnePlus 12 5G (256GB),Electronics,Mumbai,Maharashtra,West,1,64626,11928
+ORD-2026-1020,2026-02-03,Advaith Pillai,Cockatoo Hex Dumbbells 5kg Pair,Sports,Indore,Madhya Pradesh,Central,1,1739,539
+ORD-2026-1086,2026-02-03,Neha Hegde,Nivea Soft Light Moisturizing Cream 300ml,Beauty,Bengaluru,Karnataka,South,2,818,329
+ORD-2026-1173,2026-02-03,Atharv Banerjee,Cockatoo Hex Dumbbells 5kg Pair,Sports,Mumbai,Maharashtra,West,3,5202,1426
+ORD-2026-1251,2026-02-04,Anika Bansal,Tata Salt Vacuum Evaporated (1kg pk of 4),Grocery,New Delhi,Delhi,North,1,110,25
+ORD-2026-1299,2026-02-04,Pooja Choudhury,Vector X Professional Speed Skipping Rope,Sports,Jaipur,Rajasthan,North,3,1047,478
+ORD-2026-1305,2026-02-04,Amit Reddy,IFB 7kg Front Load Washing Machine,Home Appliances,Lucknow,Uttar Pradesh,North,1,30520,5734
+ORD-2026-1423,2026-02-05,Krishna Nair,Lakme Absolute Matte Melt Liquid Lip Color,Beauty,New Delhi,Delhi,North,2,1452,736
+ORD-2026-1270,2026-02-06,Advik Hebbar,Philips Air Fryer 4.1L (1400W),Home Appliances,Kolkata,West Bengal,East,1,7122,1785
+ORD-2026-1208,2026-02-07,Tanvi Menon,Strauss Anti-Skid Yoga Mat 6mm,Sports,New Delhi,Delhi,North,2,1950,786
+ORD-2026-1226,2026-02-07,Aayush Ghosh,OnePlus 12 5G (256GB),Electronics,Chennai,Tamil Nadu,South,1,64242,8962
+ORD-2026-1246,2026-02-07,Suresh Nair,Vector X Professional Speed Skipping Rope,Sports,Lucknow,Uttar Pradesh,North,1,340,163
+ORD-2026-1282,2026-02-07,Vivaan Verma,Strauss Anti-Skid Yoga Mat 6mm,Sports,Ahmedabad,Gujarat,West,2,1982,743
+ORD-2026-1308,2026-02-07,Deepak Kumar,Wildcraft Casual Backpack 30L,Fashion,New Delhi,Delhi,North,1,1936,713
+ORD-2026-1162,2026-02-08,Dhruv Dutta,Kent Grand RO Water Purifier 8L,Home Appliances,Hyderabad,Telangana,South,1,14876,3316
+ORD-2026-1407,2026-02-08,Advaith Pillai,Puma Nitro Running Shoes,Fashion,Jaipur,Rajasthan,North,5,19265,6706
+ORD-2026-1428,2026-02-08,Myra Shah,Yonex Muscle Power 29 Badminton Racket,Sports,Bengaluru,Karnataka,South,1,2568,830
+ORD-2026-1051,2026-02-09,Arjun Kumar,Men Slim Fit Cotton Kurta,Fashion,Mumbai,Maharashtra,West,4,5328,2505
+ORD-2026-1165,2026-02-10,Vikram Mishra,Dabur 100% Pure Honey (1kg),Grocery,Chennai,Tamil Nadu,South,1,433,113
+ORD-2026-1151,2026-02-11,Aarav Sharma,Kent Grand RO Water Purifier 8L,Home Appliances,Patna,Bihar,East,1,14718,3335
+ORD-2026-1351,2026-02-11,Anika Mehta,Kent Grand RO Water Purifier 8L,Home Appliances,Bengaluru,Karnataka,South,1,14829,3294
+ORD-2026-1115,2026-02-12,Avani Kapoor,W for Woman Floral Festive Anarkali,Fashion,Kolkata,West Bengal,East,2,4894,2150
+ORD-2026-1130,2026-02-12,Atharv Hegde,Minimalist 10% Niacinamide Face Serum 30ml,Beauty,Chennai,Tamil Nadu,South,1,604,259
+ORD-2026-1219,2026-02-12,Anika Bansal,Realme Pad 2 11.5-inch Tablet,Electronics,Ahmedabad,Gujarat,West,5,91360,17683
+ORD-2026-1168,2026-02-13,Saanvi Shah,Noise ColorFit Pro 5 Smartwatch,Electronics,Hyderabad,Telangana,South,2,5946,1934
+ORD-2026-1398,2026-02-13,Ayaan Reddy,Dell Inspiron 15 Core i5 Laptop,Electronics,Ahmedabad,Gujarat,West,3,162912,27207
+ORD-2026-1117,2026-02-15,Diya Patil,Samsung Galaxy S24 5G,Electronics,Bengaluru,Karnataka,South,2,150056,21042
+ORD-2026-1283,2026-02-17,Aditya Gupta,Levi's Men 511 Slim Fit Jeans,Fashion,Pune,Maharashtra,West,1,2716,1111
+ORD-2026-1339,2026-02-17,Advaith Sen,Strauss Anti-Skid Yoga Mat 6mm,Sports,Bengaluru,Karnataka,South,1,1012,429
+ORD-2026-1139,2026-02-18,Pranav Rao,Kent Grand RO Water Purifier 8L,Home Appliances,Lucknow,Uttar Pradesh,North,1,14521,3384
+ORD-2026-1169,2026-02-18,Shruti Rao,Daawat Rozana Super Basmati Rice (5kg),Grocery,Patna,Bihar,East,1,515,116
+ORD-2026-1222,2026-02-19,Avani Deshmukh,Nivea Soft Light Moisturizing Cream 300ml,Beauty,Ahmedabad,Gujarat,West,1,385,151
+ORD-2026-1183,2026-02-21,Dhruv Dutta,Realme Pad 2 11.5-inch Tablet,Electronics,Mumbai,Maharashtra,West,3,55614,11483
+ORD-2026-1221,2026-02-21,Tanvi Ghosh,Nivea Soft Light Moisturizing Cream 300ml,Beauty,Pune,Maharashtra,West,1,385,151
+ORD-2026-1129,2026-02-22,Alok Verma,Noise ColorFit Pro 5 Smartwatch,Electronics,Ahmedabad,Gujarat,West,2,6122,1924
+ORD-2026-1311,2026-02-22,Karan Kulkarni,Lakme Absolute Matte Melt Liquid Lip Color,Beauty,Mumbai,Maharashtra,West,1,776,367
+ORD-2026-1378,2026-02-22,Meera Hebbar,Minimalist 10% Niacinamide Face Serum 30ml,Beauty,Jaipur,Rajasthan,North,1,580,260
+ORD-2026-1172,2026-02-23,Neha Hegde,Philips Air Fryer 4.1L (1400W),Home Appliances,Bengaluru,Karnataka,South,4,28716,7303
+ORD-2026-1295,2026-02-24,Kavya Pillai,Cadbury Celebrations Premium Box (500g),Grocery,Ahmedabad,Gujarat,West,1,373,122
+ORD-2026-1402,2026-02-24,Shruti Das,Noise ColorFit Pro 5 Smartwatch,Electronics,Chennai,Tamil Nadu,South,2,6210,1942
+ORD-2026-1252,2026-02-25,Ananya Deshmukh,Samsung Galaxy S24 5G,Electronics,Indore,Madhya Pradesh,Central,2,152464,22962
+ORD-2026-1089,2026-02-26,Rohan Joshi,W for Woman Floral Festive Anarkali,Fashion,Ahmedabad,Gujarat,West,1,2535,1051
+ORD-2026-1276,2026-02-26,Rohan Bhattacharya,Aashirvaad Shudh Chakki Atta (10kg),Grocery,Guwahati,Assam,East,1,443,86
+ORD-2026-1190,2026-02-27,Kavya Pillai,Bajaj Rex 750W Mixer Grinder (3 Jars),Home Appliances,Kolkata,West Bengal,East,1,3245,1118
+ORD-2026-1441,2026-02-28,Advik Chatterjee,Nivia Storm Football Size 5,Sports,New Delhi,Delhi,North,1,835,299
+ORD-2026-1448,2026-02-28,Sanjay Patel,Zebronics Soundbar 160W with Subwoofer,Electronics,Hyderabad,Telangana,South,1,4544,1250
+ORD-2026-1307,2026-03-02,Vikram Mishra,Bajaj Rex 750W Mixer Grinder (3 Jars),Home Appliances,New Delhi,Delhi,North,2,6172,1965
+ORD-2026-1198,2026-03-03,Reyansh Mishra,LG 260L Double Door Refrigerator,Home Appliances,Indore,Madhya Pradesh,Central,1,25491,5626
+ORD-2026-1132,2026-03-04,Tanvi Ghosh,Noise ColorFit Pro 5 Smartwatch,Electronics,Jaipur,Rajasthan,North,1,3028,914
+ORD-2026-1146,2026-03-05,Shreya Shetty,Levi's Men 511 Slim Fit Jeans,Fashion,Patna,Bihar,East,4,10756,3856
+ORD-2026-1335,2026-03-05,Anika Mehta,Strauss Anti-Skid Yoga Mat 6mm,Sports,Bhopal,Madhya Pradesh,Central,1,996,375
+ORD-2026-1375,2026-03-06,Rajesh Iyer,Women Pure Silk Kanjeevaram Saree,Fashion,Mumbai,Maharashtra,West,2,10040,3788
+ORD-2026-1167,2026-03-07,Kabir Choudhury,Apple iPhone 15 (128GB),Electronics,Kolkata,West Bengal,East,3,208620,25767
+ORD-2026-1015,2026-03-08,Tanvi Menon,Women Pure Silk Kanjeevaram Saree,Fashion,New Delhi,Delhi,North,4,20544,8192
+ORD-2026-1055,2026-03-08,Ananya Kapoor,Bajaj Rex 750W Mixer Grinder (3 Jars),Home Appliances,Bengaluru,Karnataka,South,2,6546,1962
+ORD-2026-1147,2026-03-08,Meera Chatterjee,Aashirvaad Shudh Chakki Atta (10kg),Grocery,Mumbai,Maharashtra,West,2,904,173
+ORD-2026-1220,2026-03-08,Krishna Nair,Zebronics Soundbar 160W with Subwoofer,Electronics,Bengaluru,Karnataka,South,1,4461,1290
+ORD-2026-1363,2026-03-08,Pooja Choudhury,Men Slim Fit Cotton Kurta,Fashion,Hyderabad,Telangana,South,1,1281,552
+ORD-2026-1341,2026-03-09,Shruti Das,Dabur 100% Pure Honey (1kg),Grocery,Hyderabad,Telangana,South,1,431,127
+ORD-2026-1248,2026-03-11,Avani Deshmukh,Wildcraft Casual Backpack 30L,Fashion,Lucknow,Uttar Pradesh,North,1,1855,719
+ORD-2026-1254,2026-03-11,Shaurya Shetty,Aashirvaad Shudh Chakki Atta (10kg),Grocery,Guwahati,Assam,East,1,451,101
+ORD-2026-1300,2026-03-11,Shruti Das,Prestige Induction Cooktop 2000W,Home Appliances,Kolkata,West Bengal,East,2,5310,1696
+ORD-2026-1408,2026-03-11,Dhruv Dutta,LG 260L Double Door Refrigerator,Home Appliances,New Delhi,Delhi,North,1,26062,5288
+ORD-2026-1035,2026-03-12,Meera Chatterjee,Men Slim Fit Cotton Kurta,Fashion,New Delhi,Delhi,North,1,1280,558
+ORD-2026-1114,2026-03-13,Ananya Kapoor,Noise ColorFit Pro 5 Smartwatch,Electronics,New Delhi,Delhi,North,2,5780,1997
+ORD-2026-1301,2026-03-13,Neha Hegde,Samsung Galaxy S24 5G,Electronics,Pune,Maharashtra,West,1,77586,13162
+ORD-2026-1399,2026-03-13,Dhruv Dutta,Kent Grand RO Water Purifier 8L,Home Appliances,New Delhi,Delhi,North,2,30364,8112
+ORD-2026-1443,2026-03-14,Ishaan Iyer,OnePlus 12 5G (256GB),Electronics,Patna,Bihar,East,1,65172,12242
+ORD-2026-1029,2026-03-15,Kavya Pillai,Levi's Men 511 Slim Fit Jeans,Fashion,Kolkata,West Bengal,East,1,2787,1064
+ORD-2026-1056,2026-03-15,Ira Patil,Havells Stealth Air 1200mm Ceiling Fan,Home Appliances,Patna,Bihar,East,1,4996,1152
+ORD-2026-1228,2026-03-15,Krishna Nair,OnePlus 12 5G (256GB),Electronics,Kolkata,West Bengal,East,3,189276,27038
+ORD-2026-1417,2026-03-15,Anika Bansal,Forest Essentials Facial Cleanser Mashobra Honey,Beauty,Mumbai,Maharashtra,West,1,1515,717
+ORD-2026-1150,2026-03-16,Priya Bose,Prestige Induction Cooktop 2000W,Home Appliances,Mumbai,Maharashtra,West,3,7908,2578
+ORD-2026-1349,2026-03-16,Pooja Sengupta,Women Pure Silk Kanjeevaram Saree,Fashion,New Delhi,Delhi,North,1,4942,2019
+ORD-2026-1033,2026-03-17,Diya Patil,Allen Solly Men Formal Cotton Shirt,Fashion,Indore,Madhya Pradesh,Central,2,3290,1269
+ORD-2026-1404,2026-03-17,Dhruv Bose,IFB 7kg Front Load Washing Machine,Home Appliances,Indore,Madhya Pradesh,Central,1,28887,6329
+ORD-2026-1041,2026-03-18,Ayaan Reddy,Daawat Rozana Super Basmati Rice (5kg),Grocery,Jaipur,Rajasthan,North,2,960,238
+ORD-2026-1079,2026-03-19,Saanvi Agarwal,OnePlus 12 5G (256GB),Electronics,Bhubaneswar,Odisha,East,3,200658,34825
+ORD-2026-1021,2026-03-20,Pranav Das,Puma Nitro Running Shoes,Fashion,New Delhi,Delhi,North,3,12015,3987
+ORD-2026-1104,2026-03-20,Saanvi Agarwal,Nivia Storm Football Size 5,Sports,Chennai,Tamil Nadu,South,1,876,317
+ORD-2026-1006,2026-03-21,Anika Mehta,Dell Inspiron 15 Core i5 Laptop,Electronics,Kolkata,West Bengal,East,1,52660,9159
+ORD-2026-1149,2026-03-21,Sneha Joshi,Samsung Galaxy S24 5G,Electronics,Bengaluru,Karnataka,South,1,73517,11272
+ORD-2026-1186,2026-03-21,Meera Hebbar,Aashirvaad Shudh Chakki Atta (10kg),Grocery,Indore,Madhya Pradesh,Central,3,1287,240
+ORD-2026-1315,2026-03-21,Shaurya Mukherjee,Women Pure Silk Kanjeevaram Saree,Fashion,Guwahati,Assam,East,2,9824,3793
+ORD-2026-1416,2026-03-21,Navya Goyal,Women Pure Silk Kanjeevaram Saree,Fashion,Kolkata,West Bengal,East,1,4969,1937
+ORD-2026-1296,2026-03-22,Anika Bansal,Dabur 100% Pure Honey (1kg),Grocery,Bengaluru,Karnataka,South,1,414,106
+ORD-2026-1077,2026-03-23,Kabir Choudhury,Levi's Men 511 Slim Fit Jeans,Fashion,Bhubaneswar,Odisha,East,1,2760,1007
+ORD-2026-1380,2026-03-23,Sneha Bhattacharya,Cockatoo Hex Dumbbells 5kg Pair,Sports,Kolkata,West Bengal,East,1,1742,569
+ORD-2026-1060,2026-03-25,Aayush Ghosh,Wildcraft Casual Backpack 30L,Fashion,Bengaluru,Karnataka,South,3,5502,2012
+ORD-2026-1099,2026-03-25,Aadhya Goyal,Dabur 100% Pure Honey (1kg),Grocery,Mumbai,Maharashtra,West,1,419,118
+ORD-2026-1324,2026-03-25,Anika Bansal,Noise ColorFit Pro 5 Smartwatch,Electronics,New Delhi,Delhi,North,5,14900,4814
+ORD-2026-1091,2026-03-26,Myra Agarwal,Fortune Sunlite Refined Sunflower Oil (5L),Grocery,Guwahati,Assam,East,1,803,125
+ORD-2026-1430,2026-03-26,Vivaan Verma,Puma Nitro Running Shoes,Fashion,Mumbai,Maharashtra,West,2,8264,3006
+ORD-2026-1243,2026-03-27,Pari Bansal,Bajaj Rex 750W Mixer Grinder (3 Jars),Home Appliances,Mumbai,Maharashtra,West,2,6188,1797
+ORD-2026-1326,2026-03-27,Sanjay Patel,Yonex Muscle Power 29 Badminton Racket,Sports,Bhopal,Madhya Pradesh,Central,4,9680,2851
+ORD-2026-1121,2026-03-28,Advaith Sen,Levi's Men 511 Slim Fit Jeans,Fashion,Bengaluru,Karnataka,South,1,2840,998
+ORD-2026-1287,2026-03-28,Saanvi Shah,LG 260L Double Door Refrigerator,Home Appliances,Bhubaneswar,Odisha,East,2,52384,12349
+ORD-2026-1047,2026-03-29,Sneha Bhattacharya,Tata Salt Vacuum Evaporated (1kg pk of 4),Grocery,Patna,Bihar,East,2,212,51
+ORD-2026-1140,2026-03-30,Krishna Nair,Dabur 100% Pure Honey (1kg),Grocery,New Delhi,Delhi,North,1,411,110
+ORD-2026-1061,2026-03-31,Sneha Joshi,Puma Nitro Running Shoes,Fashion,Mumbai,Maharashtra,West,1,4005,1481
+ORD-2026-1145,2026-03-31,Aadhya Goyal,Tata Tea Gold Premium Blend (1kg),Grocery,Mumbai,Maharashtra,West,1,557,125
+ORD-2026-1266,2026-03-31,Krishna Nair,Prestige Induction Cooktop 2000W,Home Appliances,Pune,Maharashtra,West,2,5550,1702
+ORD-2026-1343,2026-03-31,Anika Mehta,Dabur 100% Pure Honey (1kg),Grocery,Bengaluru,Karnataka,South,5,2090,536
+ORD-2026-1241,2026-04-01,Sneha Bhattacharya,Noise ColorFit Pro 5 Smartwatch,Electronics,New Delhi,Delhi,North,1,2999,964
+ORD-2026-1176,2026-04-02,Sanjay Patel,Lakme Absolute Matte Melt Liquid Lip Color,Beauty,Hyderabad,Telangana,South,2,1552,775
+ORD-2026-1434,2026-04-02,Kavya Sen,Apple iPhone 15 (128GB),Electronics,New Delhi,Delhi,North,2,144584,16628
+ORD-2026-1259,2026-04-03,Tanvi Menon,Lakme Absolute Matte Melt Liquid Lip Color,Beauty,New Delhi,Delhi,North,1,764,401
+ORD-2026-1319,2026-04-04,Alok Verma,Realme Pad 2 11.5-inch Tablet,Electronics,Chennai,Tamil Nadu,South,1,17734,3570
+ORD-2026-1328,2026-04-04,Dhruv Dutta,Allen Solly Men Formal Cotton Shirt,Fashion,Kolkata,West Bengal,East,1,1758,729
+ORD-2026-1364,2026-04-04,Sneha Joshi,OnePlus 12 5G (256GB),Electronics,Hyderabad,Telangana,South,1,63347,10902
+ORD-2026-1196,2026-04-06,Aadhya Goyal,Women Pure Silk Kanjeevaram Saree,Fashion,Hyderabad,Telangana,South,1,5009,2005
+ORD-2026-1255,2026-04-06,Anika Mehta,Samsung Galaxy S24 5G,Electronics,Indore,Madhya Pradesh,Central,1,73764,10340
+ORD-2026-1340,2026-04-06,Shruti Rao,Apple iPhone 15 (128GB),Electronics,Hyderabad,Telangana,South,1,72022,8015
+ORD-2026-1122,2026-04-07,Diya Bhatia,WOW Skin Science Apple Cider Shampoo 300ml,Beauty,Jaipur,Rajasthan,North,2,904,425
+ORD-2026-1126,2026-04-08,Krishna Nair,Tata Tea Gold Premium Blend (1kg),Grocery,Bengaluru,Karnataka,South,1,543,127
+ORD-2026-1362,2026-04-09,Aditya Gupta,Men Slim Fit Cotton Kurta,Fashion,New Delhi,Delhi,North,2,2700,1291
+ORD-2026-1022,2026-04-10,Vihaan Patel,Mamaearth Vitamin C Face Wash 150ml,Beauty,Indore,Madhya Pradesh,Central,3,1059,504
+ORD-2026-1334,2026-04-10,Karan Malhotra,Bajaj Rex 750W Mixer Grinder (3 Jars),Home Appliances,Jaipur,Rajasthan,North,2,6632,2074
+ORD-2026-1345,2026-04-10,Shreya Mukherjee,IFB 7kg Front Load Washing Machine,Home Appliances,Bhubaneswar,Odisha,East,1,29899,5834
+ORD-2026-1432,2026-04-10,Reyansh Mishra,Forest Essentials Facial Cleanser Mashobra Honey,Beauty,Ahmedabad,Gujarat,West,1,1504,718
+ORD-2026-1166,2026-04-11,Sanjay Patel,Yonex Muscle Power 29 Badminton Racket,Sports,Bengaluru,Karnataka,South,1,2524,774
+ORD-2026-1235,2026-04-11,Sneha Joshi,Dabur 100% Pure Honey (1kg),Grocery,Chennai,Tamil Nadu,South,1,404,115
+ORD-2026-1097,2026-04-12,Rohan Joshi,Zebronics Soundbar 160W with Subwoofer,Electronics,Lucknow,Uttar Pradesh,North,3,13866,4150
+ORD-2026-1210,2026-04-12,Aadhya Pawar,Lakme Absolute Matte Melt Liquid Lip Color,Beauty,Pune,Maharashtra,West,3,2262,1198
+ORD-2026-1011,2026-04-13,Neha Banerjee,Daawat Rozana Super Basmati Rice (5kg),Grocery,Pune,Maharashtra,West,1,505,117
+ORD-2026-1110,2026-04-13,Amit Reddy,Nivia Storm Football Size 5,Sports,Kolkata,West Bengal,East,1,833,307
+ORD-2026-1312,2026-04-13,Riya Malhotra,Daawat Rozana Super Basmati Rice (5kg),Grocery,Jaipur,Rajasthan,North,2,960,216
+ORD-2026-1064,2026-04-14,Deepak Kumar,IFB 7kg Front Load Washing Machine,Home Appliances,Chennai,Tamil Nadu,South,3,87957,18590
+ORD-2026-1153,2026-04-14,Tanvi Ghosh,Cadbury Celebrations Premium Box (500g),Grocery,Chennai,Tamil Nadu,South,1,371,103
+ORD-2026-1234,2026-04-14,Avani Kapoor,Philips Air Fryer 4.1L (1400W),Home Appliances,Bengaluru,Karnataka,South,3,21702,6034
+ORD-2026-1321,2026-04-14,Sanjay Patel,Dell Inspiron 15 Core i5 Laptop,Electronics,Mumbai,Maharashtra,West,1,54290,10779
+ORD-2026-1409,2026-04-14,Arjun Kumar,Bajaj Rex 750W Mixer Grinder (3 Jars),Home Appliances,Bhopal,Madhya Pradesh,Central,2,6160,2056
+ORD-2026-1065,2026-04-15,Dhruv Bose,Lakme Absolute Matte Melt Liquid Lip Color,Beauty,Bhubaneswar,Odisha,East,1,729,375
+ORD-2026-1161,2026-04-15,Shreya Shetty,Vector X Professional Speed Skipping Rope,Sports,New Delhi,Delhi,North,2,714,329
+ORD-2026-1291,2026-04-15,Diya Patil,Tata Tea Gold Premium Blend (1kg),Grocery,New Delhi,Delhi,North,3,1632,366
+ORD-2026-1163,2026-04-16,Advik Chatterjee,Forest Essentials Facial Cleanser Mashobra Honey,Beauty,Mumbai,Maharashtra,West,2,2866,1290
+ORD-2026-1429,2026-04-17,Pari Mehta,IFB 7kg Front Load Washing Machine,Home Appliances,New Delhi,Delhi,North,1,30312,6167
+ORD-2026-1263,2026-04-18,Sanjay Patel,OnePlus 12 5G (256GB),Electronics,Ahmedabad,Gujarat,West,1,62996,10866
+ORD-2026-1057,2026-04-19,Pari Bansal,Prestige Induction Cooktop 2000W,Home Appliances,Jaipur,Rajasthan,North,3,8406,2772
+ORD-2026-1401,2026-04-19,Aayush Ghosh,Allen Solly Men Formal Cotton Shirt,Fashion,Chennai,Tamil Nadu,South,1,1636,643
+ORD-2026-1347,2026-04-20,Vihaan Patel,Kent Grand RO Water Purifier 8L,Home Appliances,Bhopal,Madhya Pradesh,Central,2,30160,7854
+ORD-2026-1012,2026-04-21,Pari Bansal,Noise ColorFit Pro 5 Smartwatch,Electronics,Indore,Madhya Pradesh,Central,1,2915,1000
+ORD-2026-1066,2026-04-21,Ananya Kapoor,Prestige Induction Cooktop 2000W,Home Appliances,Bengaluru,Karnataka,South,1,2649,853
+ORD-2026-1003,2026-04-23,Navya Pawar,Apple iPhone 15 (128GB),Electronics,Pune,Maharashtra,West,1,73824,10112
+ORD-2026-1195,2026-04-24,Arjun Kumar,Fortune Sunlite Refined Sunflower Oil (5L),Grocery,Bhopal,Madhya Pradesh,Central,2,1572,282
+ORD-2026-1424,2026-04-24,Rohan Joshi,Men Slim Fit Cotton Kurta,Fashion,Ahmedabad,Gujarat,West,2,2588,1220
+ORD-2026-1350,2026-04-25,Karan Malhotra,Noise ColorFit Pro 5 Smartwatch,Electronics,Hyderabad,Telangana,South,2,6114,1974
+ORD-2026-1431,2026-04-27,Sneha Bhattacharya,Yonex Muscle Power 29 Badminton Racket,Sports,Kolkata,West Bengal,East,1,2438,851
+ORD-2026-1414,2026-04-28,Priya Bose,Philips Air Fryer 4.1L (1400W),Home Appliances,Ahmedabad,Gujarat,West,1,7115,1953
+ORD-2026-1231,2026-04-29,Rajesh Iyer,Men Slim Fit Cotton Kurta,Fashion,Jaipur,Rajasthan,North,1,1248,547
+ORD-2026-1445,2026-04-29,Aadhya Pawar,Tata Salt Vacuum Evaporated (1kg pk of 4),Grocery,Bengaluru,Karnataka,South,2,216,46
+ORD-2026-1118,2026-04-30,Pari Bansal,Dell Inspiron 15 Core i5 Laptop,Electronics,Kolkata,West Bengal,East,1,54062,11291
+ORD-2026-1143,2026-04-30,Dhruv Bose,Yonex Muscle Power 29 Badminton Racket,Sports,Mumbai,Maharashtra,West,3,7500,2617
+ORD-2026-1333,2026-04-30,Saanvi Shah,Dabur 100% Pure Honey (1kg),Grocery,Ahmedabad,Gujarat,West,1,405,123
+ORD-2026-1048,2026-05-01,Neha Banerjee,boAt Rockerz 450 Bluetooth Headphone,Electronics,Ahmedabad,Gujarat,West,2,3084,1158
+ORD-2026-1410,2026-05-01,Sanjay Patel,IFB 7kg Front Load Washing Machine,Home Appliances,Kolkata,West Bengal,East,1,30905,6455
+ORD-2026-1442,2026-05-01,Vivaan Verma,Daawat Rozana Super Basmati Rice (5kg),Grocery,Kolkata,West Bengal,East,1,492,103
+ORD-2026-1171,2026-05-02,Pranav Das,Tata Tea Gold Premium Blend (1kg),Grocery,Ahmedabad,Gujarat,West,3,1632,404
+ORD-2026-1293,2026-05-02,Avani Deshmukh,Forest Essentials Facial Cleanser Mashobra Honey,Beauty,Bengaluru,Karnataka,South,1,1534,721
+ORD-2026-1322,2026-05-02,Vivaan Verma,IFB 7kg Front Load Washing Machine,Home Appliances,New Delhi,Delhi,North,1,30535,6053
+ORD-2026-1330,2026-05-02,Rajesh Iyer,Apple iPhone 15 (128GB),Electronics,New Delhi,Delhi,North,1,69614,9089
+ORD-2026-1336,2026-05-02,Kavya Sen,Fortune Sunlite Refined Sunflower Oil (5L),Grocery,Mumbai,Maharashtra,West,2,1554,304
+ORD-2026-1353,2026-05-03,Pranav Rao,Women Pure Silk Kanjeevaram Saree,Fashion,Lucknow,Uttar Pradesh,North,1,4968,1902
+ORD-2026-1298,2026-05-04,Amit Reddy,Zebronics Soundbar 160W with Subwoofer,Electronics,Mumbai,Maharashtra,West,1,4400,1232
+ORD-2026-1327,2026-05-04,Aditya Gupta,Bajaj Rex 750W Mixer Grinder (3 Jars),Home Appliances,Indore,Madhya Pradesh,Central,2,6480,2192
+ORD-2026-1420,2026-05-04,Shaurya Shetty,Allen Solly Men Formal Cotton Shirt,Fashion,Jaipur,Rajasthan,North,1,1753,742
+ORD-2026-1265,2026-05-05,Diya Patil,Bajaj Rex 750W Mixer Grinder (3 Jars),Home Appliances,New Delhi,Delhi,North,1,3233,964
+ORD-2026-1439,2026-05-05,Saanvi Agarwal,Yonex Muscle Power 29 Badminton Racket,Sports,Pune,Maharashtra,West,5,12335,3871
+ORD-2026-1204,2026-05-06,Amit Reddy,Samsung Galaxy S24 5G,Electronics,Hyderabad,Telangana,South,5,380525,47963
+ORD-2026-1206,2026-05-06,Sunil Sharma,Cockatoo Hex Dumbbells 5kg Pair,Sports,Kolkata,West Bengal,East,1,1846,533
+ORD-2026-1419,2026-05-06,Pranav Das,Nivea Soft Light Moisturizing Cream 300ml,Beauty,New Delhi,Delhi,North,4,1608,646
+ORD-2026-1297,2026-05-08,Shreya Shetty,Aashirvaad Shudh Chakki Atta (10kg),Grocery,Mumbai,Maharashtra,West,1,442,96
+ORD-2026-1271,2026-05-09,Kabir Choudhury,Realme Pad 2 11.5-inch Tablet,Electronics,Hyderabad,Telangana,South,1,18031,3448
+ORD-2026-1313,2026-05-09,Aarav Sharma,Minimalist 10% Niacinamide Face Serum 30ml,Beauty,Kolkata,West Bengal,East,1,623,275
+ORD-2026-1023,2026-05-11,Dhruv Dutta,Allen Solly Men Formal Cotton Shirt,Fashion,Indore,Madhya Pradesh,Central,1,1675,632
+ORD-2026-1281,2026-05-11,Anika Mehta,Zebronics Soundbar 160W with Subwoofer,Electronics,Lucknow,Uttar Pradesh,North,4,17780,5268
+ORD-2026-1008,2026-05-12,Pari Bansal,Men Slim Fit Cotton Kurta,Fashion,Indore,Madhya Pradesh,Central,2,2654,1245
+ORD-2026-1277,2026-05-13,Tanvi Menon,Dabur 100% Pure Honey (1kg),Grocery,Mumbai,Maharashtra,West,2,842,226
+ORD-2026-1232,2026-05-14,Ishaan Iyer,Daawat Rozana Super Basmati Rice (5kg),Grocery,Hyderabad,Telangana,South,2,978,230
+ORD-2026-1391,2026-05-15,Aayush Menon,boAt Rockerz 450 Bluetooth Headphone,Electronics,Lucknow,Uttar Pradesh,North,1,1529,495
+ORD-2026-1107,2026-05-16,Aayush Menon,Women Pure Silk Kanjeevaram Saree,Fashion,Mumbai,Maharashtra,West,1,5143,2000
+ORD-2026-1370,2026-05-16,Aditya Gupta,Levi's Men 511 Slim Fit Jeans,Fashion,Hyderabad,Telangana,South,2,5514,1995
+ORD-2026-1053,2026-05-17,Pari Bansal,Noise ColorFit Pro 5 Smartwatch,Electronics,Indore,Madhya Pradesh,Central,2,6216,1945
+ORD-2026-1085,2026-05-17,Rohan Joshi,W for Woman Floral Festive Anarkali,Fashion,Lucknow,Uttar Pradesh,North,1,2520,1089
+ORD-2026-1116,2026-05-18,Shaurya Shetty,LG 260L Double Door Refrigerator,Home Appliances,New Delhi,Delhi,North,1,25462,5427
+ORD-2026-1156,2026-05-19,Pooja Sengupta,Yonex Muscle Power 29 Badminton Racket,Sports,Bengaluru,Karnataka,South,1,2456,751
+ORD-2026-1158,2026-05-19,Pranav Das,Allen Solly Men Formal Cotton Shirt,Fashion,Bengaluru,Karnataka,South,2,3402,1385
+ORD-2026-1031,2026-05-20,Dhruv Dutta,Nivea Soft Light Moisturizing Cream 300ml,Beauty,Chennai,Tamil Nadu,South,1,384,154
+ORD-2026-1450,2026-05-20,Pooja Sengupta,Bajaj Rex 750W Mixer Grinder (3 Jars),Home Appliances,Jaipur,Rajasthan,North,2,6184,1922
+ORD-2026-1112,2026-05-21,Saanvi Agarwal,Daawat Rozana Super Basmati Rice (5kg),Grocery,Pune,Maharashtra,West,4,2072,480
+ORD-2026-1120,2026-05-21,Kabir Sengupta,OnePlus 12 5G (256GB),Electronics,Patna,Bihar,East,3,188595,32415
+ORD-2026-1131,2026-05-21,Pooja Choudhury,Kent Grand RO Water Purifier 8L,Home Appliances,Ahmedabad,Gujarat,West,1,14853,3503
+ORD-2026-1185,2026-05-21,Ira Bhatia,boAt Rockerz 450 Bluetooth Headphone,Electronics,Bengaluru,Karnataka,South,2,2922,1016
+ORD-2026-1267,2026-05-21,Sneha Bhattacharya,Cadbury Celebrations Premium Box (500g),Grocery,Patna,Bihar,East,3,1146,329
+ORD-2026-1386,2026-05-21,Krishna Nair,Philips Air Fryer 4.1L (1400W),Home Appliances,Bengaluru,Karnataka,South,1,7069,2062
+ORD-2026-1002,2026-05-23,Advaith Pillai,W for Woman Floral Festive Anarkali,Fashion,Mumbai,Maharashtra,West,1,2545,1110
+ORD-2026-1014,2026-05-23,Saanvi Agarwal,Tata Tea Gold Premium Blend (1kg),Grocery,New Delhi,Delhi,North,3,1656,455
+ORD-2026-1205,2026-05-23,Meera Hebbar,Minimalist 10% Niacinamide Face Serum 30ml,Beauty,Lucknow,Uttar Pradesh,North,3,1848,787
+ORD-2026-1098,2026-05-24,Rohan Bhattacharya,Dell Inspiron 15 Core i5 Laptop,Electronics,Indore,Madhya Pradesh,Central,1,53450,9919
+ORD-2026-1338,2026-05-24,Diya Bhatia,Yonex Muscle Power 29 Badminton Racket,Sports,New Delhi,Delhi,North,3,7662,2330
+ORD-2026-1075,2026-05-26,Shruti Das,Kent Grand RO Water Purifier 8L,Home Appliances,Bengaluru,Karnataka,South,2,30140,6826
+ORD-2026-1256,2026-05-26,Tanvi Ghosh,Puma Nitro Running Shoes,Fashion,Bengaluru,Karnataka,South,1,4062,1353
+ORD-2026-1323,2026-05-26,Kavya Pillai,Realme Pad 2 11.5-inch Tablet,Electronics,Hyderabad,Telangana,South,4,71688,13160
+ORD-2026-1242,2026-05-27,Dhruv Dutta,Wildcraft Casual Backpack 30L,Fashion,Hyderabad,Telangana,South,1,1911,730
+ORD-2026-1019,2026-05-28,Advaith Pillai,Tata Salt Vacuum Evaporated (1kg pk of 4),Grocery,Bengaluru,Karnataka,South,1,112,22
+ORD-2026-1427,2026-05-28,Shruti Das,Cadbury Celebrations Premium Box (500g),Grocery,Bengaluru,Karnataka,South,1,377,109
+ORD-2026-1071,2026-05-29,Vivaan Verma,Aashirvaad Shudh Chakki Atta (10kg),Grocery,Hyderabad,Telangana,South,3,1368,302
+ORD-2026-1394,2026-05-29,Ayaan Reddy,Puma Nitro Running Shoes,Fashion,Chennai,Tamil Nadu,South,1,3913,1342
+ORD-2026-1106,2026-05-31,Arjun Kumar,Puma Nitro Running Shoes,Fashion,Chennai,Tamil Nadu,South,1,3844,1448
+ORD-2026-1109,2026-05-31,Shruti Das,Samsung Galaxy S24 5G,Electronics,Pune,Maharashtra,West,1,76845,12918
+ORD-2026-1214,2026-05-31,Reyansh Mishra,Aashirvaad Shudh Chakki Atta (10kg),Grocery,Ahmedabad,Gujarat,West,1,432,77
+ORD-2026-1294,2026-05-31,Atharv Hegde,Apple iPhone 15 (128GB),Electronics,Kolkata,West Bengal,East,5,370430,53692
+ORD-2026-1389,2026-06-01,Aayush Menon,OnePlus 12 5G (256GB),Electronics,Kolkata,West Bengal,East,1,63766,10377
+ORD-2026-1081,2026-06-02,Aadhya Pawar,Philips Air Fryer 4.1L (1400W),Home Appliances,Kolkata,West Bengal,East,2,13842,3525
+ORD-2026-1332,2026-06-02,Aayush Ghosh,W for Woman Floral Festive Anarkali,Fashion,Mumbai,Maharashtra,West,1,2485,1056
+ORD-2026-1244,2026-06-03,Diya Patil,Forest Essentials Facial Cleanser Mashobra Honey,Beauty,Pune,Maharashtra,West,2,2838,1406
+ORD-2026-1316,2026-06-03,Saanvi Shah,Vector X Professional Speed Skipping Rope,Sports,Chennai,Tamil Nadu,South,1,361,178
+ORD-2026-1437,2026-06-03,Shreya Shetty,Bajaj Rex 750W Mixer Grinder (3 Jars),Home Appliances,Kolkata,West Bengal,East,2,6600,1949
+ORD-2026-1397,2026-06-04,Riya Kulkarni,Mamaearth Vitamin C Face Wash 150ml,Beauty,Lucknow,Uttar Pradesh,North,1,348,165
+ORD-2026-1094,2026-06-05,Shaurya Shetty,Women Pure Silk Kanjeevaram Saree,Fashion,Mumbai,Maharashtra,West,2,9690,3631
+ORD-2026-1125,2026-06-06,Karan Kulkarni,Women Pure Silk Kanjeevaram Saree,Fashion,Bengaluru,Karnataka,South,1,4900,1944
+ORD-2026-1024,2026-06-08,Avani Kapoor,Minimalist 10% Niacinamide Face Serum 30ml,Beauty,Hyderabad,Telangana,South,2,1170,500
+ORD-2026-1348,2026-06-08,Riya Kulkarni,Minimalist 10% Niacinamide Face Serum 30ml,Beauty,Mumbai,Maharashtra,West,3,1860,778
+ORD-2026-1238,2026-06-09,Sai Singh,Cadbury Celebrations Premium Box (500g),Grocery,Patna,Bihar,East,1,368,108
+ORD-2026-1387,2026-06-09,Ira Bhatia,LG 260L Double Door Refrigerator,Home Appliances,Patna,Bihar,East,1,25831,6184
+ORD-2026-1010,2026-06-10,Rohan Bhattacharya,Dabur 100% Pure Honey (1kg),Grocery,Kolkata,West Bengal,East,1,434,134
+ORD-2026-1046,2026-06-10,Priya Dutta,Wildcraft Casual Backpack 30L,Fashion,Pune,Maharashtra,West,1,1829,735
+ORD-2026-1067,2026-06-10,Sneha Joshi,Philips Air Fryer 4.1L (1400W),Home Appliances,Bengaluru,Karnataka,South,5,35165,9051
+ORD-2026-1194,2026-06-10,Pranav Das,IFB 7kg Front Load Washing Machine,Home Appliances,Patna,Bihar,East,1,29965,6477
+ORD-2026-1218,2026-06-10,Aditya Gupta,Apple iPhone 15 (128GB),Electronics,Hyderabad,Telangana,South,1,74654,10011
+ORD-2026-1113,2026-06-11,Krishna Nair,Nivia Storm Football Size 5,Sports,New Delhi,Delhi,North,2,1762,569
+ORD-2026-1068,2026-06-12,Anika Mehta,LG 260L Double Door Refrigerator,Home Appliances,New Delhi,Delhi,North,1,26128,5607
+ORD-2026-1213,2026-06-12,Pari Bansal,Tata Tea Gold Premium Blend (1kg),Grocery,Kolkata,West Bengal,East,1,577,149
+ORD-2026-1233,2026-06-12,Priya Bose,Cadbury Celebrations Premium Box (500g),Grocery,Bengaluru,Karnataka,South,3,1155,373
+ORD-2026-1384,2026-06-12,Kavya Sen,LG 260L Double Door Refrigerator,Home Appliances,Jaipur,Rajasthan,North,1,26110,5602
+ORD-2026-1005,2026-06-13,Dhruv Dutta,Dell Inspiron 15 Core i5 Laptop,Electronics,Lucknow,Uttar Pradesh,North,1,53151,8890
+ORD-2026-1050,2026-06-13,Meera Chatterjee,Wildcraft Casual Backpack 30L,Fashion,Jaipur,Rajasthan,North,1,1943,748
+ORD-2026-1052,2026-06-13,Aditya Gupta,Noise ColorFit Pro 5 Smartwatch,Electronics,Mumbai,Maharashtra,West,1,3054,911
+ORD-2026-1447,2026-06-13,Vihaan Patel,W for Woman Floral Festive Anarkali,Fashion,Mumbai,Maharashtra,West,4,9896,4114
+ORD-2026-1179,2026-06-14,Manish Singh,Puma Nitro Running Shoes,Fashion,Mumbai,Maharashtra,West,1,4050,1394
+ORD-2026-1070,2026-06-15,Rahul Gupta,Havells Stealth Air 1200mm Ceiling Fan,Home Appliances,Bengaluru,Karnataka,South,2,9414,2481
+ORD-2026-1275,2026-06-15,Tanvi Menon,IFB 7kg Front Load Washing Machine,Home Appliances,New Delhi,Delhi,North,1,29909,6792
+ORD-2026-1390,2026-06-17,Krishna Nair,Noise ColorFit Pro 5 Smartwatch,Electronics,Mumbai,Maharashtra,West,3,9189,2821
+ORD-2026-1376,2026-06-18,Myra Shah,Minimalist 10% Niacinamide Face Serum 30ml,Beauty,Mumbai,Maharashtra,West,1,583,260
+ORD-2026-1357,2026-06-19,Sanjay Patel,Allen Solly Men Formal Cotton Shirt,Fashion,Hyderabad,Telangana,South,1,1706,683
+ORD-2026-1435,2026-06-19,Rohan Joshi,Kent Grand RO Water Purifier 8L,Home Appliances,New Delhi,Delhi,North,1,15330,3469
+ORD-2026-1403,2026-06-20,Kavya Sen,Aashirvaad Shudh Chakki Atta (10kg),Grocery,Kolkata,West Bengal,East,2,880,155
+ORD-2026-1133,2026-06-21,Arjun Kumar,Puma Nitro Running Shoes,Fashion,Patna,Bihar,East,5,20215,7295
+ORD-2026-1337,2026-06-21,Advik Chatterjee,Prestige Induction Cooktop 2000W,Home Appliances,Bengaluru,Karnataka,South,1,2799,887
+ORD-2026-1004,2026-06-23,Saanvi Agarwal,Havells Stealth Air 1200mm Ceiling Fan,Home Appliances,Pune,Maharashtra,West,1,5087,1454
+ORD-2026-1025,2026-06-23,Ananya Kapoor,Cadbury Celebrations Premium Box (500g),Grocery,New Delhi,Delhi,North,1,366,119
+ORD-2026-1080,2026-06-24,Pari Bansal,Wildcraft Casual Backpack 30L,Fashion,Kolkata,West Bengal,East,1,1896,674
+ORD-2026-1039,2026-06-25,Manish Singh,Kent Grand RO Water Purifier 8L,Home Appliances,Indore,Madhya Pradesh,Central,2,31014,7547
+ORD-2026-1095,2026-06-26,Kavya Sen,Samsung Galaxy S24 5G,Electronics,Indore,Madhya Pradesh,Central,1,74601,12978
+ORD-2026-1187,2026-06-27,Krishna Nair,OnePlus 12 5G (256GB),Electronics,Mumbai,Maharashtra,West,1,67024,10581
+ORD-2026-1197,2026-06-27,Neha Banerjee,Aashirvaad Shudh Chakki Atta (10kg),Grocery,Lucknow,Uttar Pradesh,North,4,1764,308
+ORD-2026-1314,2026-06-27,Rahul Gupta,W for Woman Floral Festive Anarkali,Fashion,Bengaluru,Karnataka,South,1,2561,1056
+ORD-2026-1359,2026-06-27,Avani Kapoor,IFB 7kg Front Load Washing Machine,Home Appliances,Patna,Bihar,East,1,30340,6864
+ORD-2026-1182,2026-06-29,Tanvi Ghosh,Women Pure Silk Kanjeevaram Saree,Fashion,Hyderabad,Telangana,South,1,4971,1965
+ORD-2026-1230,2026-06-29,Diya Bhatia,Lakme Absolute Matte Melt Liquid Lip Color,Beauty,Mumbai,Maharashtra,West,3,2286,1103
+ORD-2026-1405,2026-06-29,Arjun Kumar,Forest Essentials Facial Cleanser Mashobra Honey,Beauty,Patna,Bihar,East,1,1459,716
+ORD-2026-1273,2026-06-30,Vikram Mishra,OnePlus 12 5G (256GB),Electronics,Hyderabad,Telangana,South,2,128948,18438
+ORD-2026-1373,2026-06-30,Reyansh Mishra,Samsung Galaxy S24 5G,Electronics,Mumbai,Maharashtra,West,1,76959,11513
+ORD-2026-1049,2026-07-01,Sneha Joshi,Nivia Storm Football Size 5,Sports,Chennai,Tamil Nadu,South,2,1668,620
+ORD-2026-1203,2026-07-01,Myra Agarwal,Women Pure Silk Kanjeevaram Saree,Fashion,Ahmedabad,Gujarat,West,2,10004,4142
+ORD-2026-1090,2026-07-02,Pooja Sengupta,Puma Nitro Running Shoes,Fashion,Mumbai,Maharashtra,West,1,3869,1374
+ORD-2026-1260,2026-07-02,Riya Malhotra,Men Slim Fit Cotton Kurta,Fashion,Lucknow,Uttar Pradesh,North,3,3912,1871
+ORD-2026-1264,2026-07-02,Manish Singh,Strauss Anti-Skid Yoga Mat 6mm,Sports,New Delhi,Delhi,North,4,3936,1472
+ORD-2026-1318,2026-07-02,Pooja Choudhury,Bajaj Rex 750W Mixer Grinder (3 Jars),Home Appliances,Bhubaneswar,Odisha,East,1,3213,973
+ORD-2026-1042,2026-07-04,Neha Hegde,Nivia Storm Football Size 5,Sports,Chennai,Tamil Nadu,South,2,1646,539
+ORD-2026-1093,2026-07-04,Rohan Bhattacharya,Wildcraft Casual Backpack 30L,Fashion,Mumbai,Maharashtra,West,1,1855,684
+ORD-2026-1355,2026-07-05,Advaith Pillai,Dell Inspiron 15 Core i5 Laptop,Electronics,Kolkata,West Bengal,East,1,54934,10211
+ORD-2026-1247,2026-07-07,Priya Bose,Nivia Storm Football Size 5,Sports,Hyderabad,Telangana,South,1,833,270
+ORD-2026-1320,2026-07-07,Avani Deshmukh,Dabur 100% Pure Honey (1kg),Grocery,Ahmedabad,Gujarat,West,3,1266,375
+ORD-2026-1317,2026-07-08,Saanvi Shah,Women Pure Silk Kanjeevaram Saree,Fashion,Hyderabad,Telangana,South,2,10354,4167
+ORD-2026-1128,2026-07-09,Vihaan Patel,Aashirvaad Shudh Chakki Atta (10kg),Grocery,Patna,Bihar,East,1,438,79
+ORD-2026-1358,2026-07-09,Priya Dutta,Bajaj Rex 750W Mixer Grinder (3 Jars),Home Appliances,Pune,Maharashtra,West,3,9633,3224
+ORD-2026-1103,2026-07-11,Karan Kulkarni,Vector X Professional Speed Skipping Rope,Sports,Bengaluru,Karnataka,South,1,355,178
+ORD-2026-1212,2026-07-11,Pranav Rao,Havells Stealth Air 1200mm Ceiling Fan,Home Appliances,Bhopal,Madhya Pradesh,Central,1,4791,1236
+ORD-2026-1379,2026-07-11,Avani Kapoor,Levi's Men 511 Slim Fit Jeans,Fashion,Bengaluru,Karnataka,South,1,2909,1171
+ORD-2026-1388,2026-07-11,Pranav Das,Strauss Anti-Skid Yoga Mat 6mm,Sports,Patna,Bihar,East,1,1038,403
+ORD-2026-1444,2026-07-11,Shaurya Shetty,Dell Inspiron 15 Core i5 Laptop,Electronics,Pune,Maharashtra,West,1,54400,9719
+ORD-2026-1063,2026-07-12,Anika Mehta,Fortune Sunlite Refined Sunflower Oil (5L),Grocery,Ahmedabad,Gujarat,West,1,780,133
+ORD-2026-1088,2026-07-12,Neha Hegde,Samsung Galaxy S24 5G,Electronics,Indore,Madhya Pradesh,Central,1,75736,13234
+ORD-2026-1124,2026-07-12,Aarav Sharma,Vector X Professional Speed Skipping Rope,Sports,New Delhi,Delhi,North,4,1444,691
+ORD-2026-1136,2026-07-12,Vikram Mishra,IFB 7kg Front Load Washing Machine,Home Appliances,Ahmedabad,Gujarat,West,1,30052,5807
+ORD-2026-1360,2026-07-12,Karan Malhotra,Kent Grand RO Water Purifier 8L,Home Appliances,Bengaluru,Karnataka,South,1,15376,3633
+ORD-2026-1377,2026-07-12,Saanvi Shah,Allen Solly Men Formal Cotton Shirt,Fashion,Mumbai,Maharashtra,West,1,1644,706
+ORD-2026-1154,2026-07-13,Deepak Kumar,Cadbury Celebrations Premium Box (500g),Grocery,Chennai,Tamil Nadu,South,1,371,100
+ORD-2026-1193,2026-07-13,Sai Singh,Men Slim Fit Cotton Kurta,Fashion,New Delhi,Delhi,North,2,2494,1056
+ORD-2026-1269,2026-07-13,Shruti Rao,Levi's Men 511 Slim Fit Jeans,Fashion,Ahmedabad,Gujarat,West,3,8127,3100
+ORD-2026-1272,2026-07-13,Shruti Das,Kent Grand RO Water Purifier 8L,Home Appliances,Bhopal,Madhya Pradesh,Central,1,15576,3833
+ORD-2026-1342,2026-07-13,Amit Reddy,Men Slim Fit Cotton Kurta,Fashion,Mumbai,Maharashtra,West,2,2678,1277
+ORD-2026-1082,2026-07-14,Navya Goyal,Prestige Induction Cooktop 2000W,Home Appliances,Ahmedabad,Gujarat,West,1,2779,855
+ORD-2026-1188,2026-07-14,Kavya Pillai,Kent Grand RO Water Purifier 8L,Home Appliances,Lucknow,Uttar Pradesh,North,1,15293,3749
+ORD-2026-1141,2026-07-15,Saanvi Shah,IFB 7kg Front Load Washing Machine,Home Appliances,Pune,Maharashtra,West,1,29783,6213
+ORD-2026-1184,2026-07-16,Rahul Gupta,Aashirvaad Shudh Chakki Atta (10kg),Grocery,Mumbai,Maharashtra,West,1,438,93
+ORD-2026-1286,2026-07-17,Navya Pawar,Aashirvaad Shudh Chakki Atta (10kg),Grocery,Chennai,Tamil Nadu,South,2,892,200
+ORD-2026-1329,2026-07-17,Pooja Choudhury,boAt Rockerz 450 Bluetooth Headphone,Electronics,Bhopal,Madhya Pradesh,Central,3,4530,1649
+ORD-2026-1418,2026-07-17,Navya Goyal,Lakme Absolute Matte Melt Liquid Lip Color,Beauty,Indore,Madhya Pradesh,Central,1,772,365
+ORD-2026-1422,2026-07-17,Pari Mehta,Women Pure Silk Kanjeevaram Saree,Fashion,Patna,Bihar,East,2,10064,4034
+ORD-2026-1440,2026-07-17,Alok Verma,Noise ColorFit Pro 5 Smartwatch,Electronics,New Delhi,Delhi,North,1,3055,1019
+ORD-2026-1044,2026-07-18,Pooja Sengupta,OnePlus 12 5G (256GB),Electronics,Chennai,Tamil Nadu,South,2,134518,23006
+ORD-2026-1084,2026-07-18,Shreya Mukherjee,Forest Essentials Facial Cleanser Mashobra Honey,Beauty,Chennai,Tamil Nadu,South,1,1496,750
+ORD-2026-1191,2026-07-18,Karan Malhotra,Puma Nitro Running Shoes,Fashion,New Delhi,Delhi,North,5,20395,7744
+ORD-2026-1290,2026-07-18,Myra Agarwal,Kent Grand RO Water Purifier 8L,Home Appliances,Ahmedabad,Gujarat,West,1,14986,3531
+ORD-2026-1119,2026-07-19,Anika Mehta,Prestige Induction Cooktop 2000W,Home Appliances,Bengaluru,Karnataka,South,1,2741,853
+ORD-2026-1392,2026-07-20,Karan Kulkarni,IFB 7kg Front Load Washing Machine,Home Appliances,Kolkata,West Bengal,East,1,29383,5514
+ORD-2026-1027,2026-07-21,Shruti Das,Minimalist 10% Niacinamide Face Serum 30ml,Beauty,Hyderabad,Telangana,South,1,616,255
+ORD-2026-1045,2026-07-21,Kabir Choudhury,OnePlus 12 5G (256GB),Electronics,Indore,Madhya Pradesh,Central,1,65213,10113
+ORD-2026-1032,2026-07-22,Kabir Sengupta,Men Slim Fit Cotton Kurta,Fashion,Mumbai,Maharashtra,West,2,2552,1187
+ORD-2026-1073,2026-07-22,Vivaan Verma,Levi's Men 511 Slim Fit Jeans,Fashion,Jaipur,Rajasthan,North,2,5540,2124
+ORD-2026-1155,2026-07-22,Meera Hebbar,Havells Stealth Air 1200mm Ceiling Fan,Home Appliances,New Delhi,Delhi,North,1,4865,1132
+ORD-2026-1164,2026-07-23,Alok Verma,boAt Rockerz 450 Bluetooth Headphone,Electronics,Lucknow,Uttar Pradesh,North,1,1528,537
+ORD-2026-1134,2026-07-24,Diya Bhatia,Levi's Men 511 Slim Fit Jeans,Fashion,Mumbai,Maharashtra,West,2,5748,2090
+ORD-2026-1170,2026-07-24,Kavya Pillai,Vector X Professional Speed Skipping Rope,Sports,Bengaluru,Karnataka,South,1,351,176
+ORD-2026-1446,2026-07-26,Atharv Banerjee,LG 260L Double Door Refrigerator,Home Appliances,Kolkata,West Bengal,East,2,53892,11585
+ORD-2026-1054,2026-07-27,Karan Malhotra,Fortune Sunlite Refined Sunflower Oil (5L),Grocery,Chennai,Tamil Nadu,South,4,3020,479
+ORD-2026-1284,2026-07-27,Diya Bhatia,Dell Inspiron 15 Core i5 Laptop,Electronics,Guwahati,Assam,East,3,158535,29630
+ORD-2026-1030,2026-07-28,Meera Chatterjee,boAt Rockerz 450 Bluetooth Headphone,Electronics,Bhubaneswar,Odisha,East,1,1553,579
+ORD-2026-1087,2026-07-29,Reyansh Mishra,Noise ColorFit Pro 5 Smartwatch,Electronics,Jaipur,Rajasthan,North,4,12180,3626
+ORD-2026-1215,2026-07-30,Vikram Mishra,boAt Rockerz 450 Bluetooth Headphone,Electronics,Chennai,Tamil Nadu,South,2,2912,1083
+ORD-2026-1280,2026-07-30,Advaith Sen,Wildcraft Casual Backpack 30L,Fashion,Bhopal,Madhya Pradesh,Central,3,5904,2325
+ORD-2026-1406,2026-07-30,Rahul Gupta,Fortune Sunlite Refined Sunflower Oil (5L),Grocery,Kolkata,West Bengal,East,1,762,131
+ORD-2026-1229,2026-07-31,Navya Goyal,Samsung Galaxy S24 5G,Electronics,Jaipur,Rajasthan,North,2,154850,19797
+ORD-2026-1240,2026-07-31,Suresh Nair,Allen Solly Men Formal Cotton Shirt,Fashion,Patna,Bihar,East,3,5088,2001
+ORD-2026-1302,2026-08-01,Saanvi Agarwal,Dell Inspiron 15 Core i5 Laptop,Electronics,Mumbai,Maharashtra,West,2,109212,19736
+ORD-2026-1426,2026-08-01,Aayush Menon,Cockatoo Hex Dumbbells 5kg Pair,Sports,Patna,Bihar,East,3,5544,1768
+ORD-2026-1092,2026-08-02,Kavya Sen,Minimalist 10% Niacinamide Face Serum 30ml,Beauty,Lucknow,Uttar Pradesh,North,1,621,250
+ORD-2026-1292,2026-08-02,Sai Singh,OnePlus 12 5G (256GB),Electronics,Bengaluru,Karnataka,South,1,64098,9643
+ORD-2026-1412,2026-08-02,Sneha Joshi,Havells Stealth Air 1200mm Ceiling Fan,Home Appliances,Bhopal,Madhya Pradesh,Central,3,14898,3874
+ORD-2026-1026,2026-08-03,Navya Goyal,boAt Rockerz 450 Bluetooth Headphone,Electronics,Bhubaneswar,Odisha,East,1,1520,488
+ORD-2026-1059,2026-08-04,Pranav Das,Philips Air Fryer 4.1L (1400W),Home Appliances,Bengaluru,Karnataka,South,1,7017,2007
+ORD-2026-1127,2026-08-05,Pooja Choudhury,Philips Air Fryer 4.1L (1400W),Home Appliances,Bengaluru,Karnataka,South,1,6968,2135
+ORD-2026-1199,2026-08-06,Priya Bose,Bajaj Rex 750W Mixer Grinder (3 Jars),Home Appliances,Chennai,Tamil Nadu,South,1,3314,1023
+ORD-2026-1137,2026-08-07,Vihaan Patel,Nivia Storm Football Size 5,Sports,Ahmedabad,Gujarat,West,2,1682,625
+ORD-2026-1245,2026-08-08,Atharv Hegde,Zebronics Soundbar 160W with Subwoofer,Electronics,Hyderabad,Telangana,South,1,4351,1415
+ORD-2026-1250,2026-08-08,Priya Bose,Strauss Anti-Skid Yoga Mat 6mm,Sports,Bhubaneswar,Odisha,East,1,1010,410
+ORD-2026-1385,2026-08-08,Shreya Mukherjee,Yonex Muscle Power 29 Badminton Racket,Sports,Mumbai,Maharashtra,West,3,7575,2631
+ORD-2026-1105,2026-08-09,Advaith Sen,Forest Essentials Facial Cleanser Mashobra Honey,Beauty,Jaipur,Rajasthan,North,1,1445,666
+ORD-2026-1178,2026-08-09,Reyansh Mishra,Dabur 100% Pure Honey (1kg),Grocery,Hyderabad,Telangana,South,2,858,216
+ORD-2026-1202,2026-08-09,Aayush Menon,Forest Essentials Facial Cleanser Mashobra Honey,Beauty,Mumbai,Maharashtra,West,1,1456,699
+ORD-2026-1257,2026-08-09,Ishaan Iyer,Nivea Soft Light Moisturizing Cream 300ml,Beauty,Bhopal,Madhya Pradesh,Central,1,406,150
+ORD-2026-1411,2026-08-09,Shruti Rao,Allen Solly Men Formal Cotton Shirt,Fashion,Ahmedabad,Gujarat,West,2,3278,1382
+ORD-2026-1036,2026-08-10,Aayush Ghosh,WOW Skin Science Apple Cider Shampoo 300ml,Beauty,New Delhi,Delhi,North,1,432,180
+ORD-2026-1007,2026-08-11,Ira Patil,Zebronics Soundbar 160W with Subwoofer,Electronics,Kolkata,West Bengal,East,1,4508,1446
+ORD-2026-1028,2026-08-11,Shruti Das,Noise ColorFit Pro 5 Smartwatch,Electronics,Bhopal,Madhya Pradesh,Central,1,2921,928
+ORD-2026-1142,2026-08-12,Priya Bose,Forest Essentials Facial Cleanser Mashobra Honey,Beauty,Bengaluru,Karnataka,South,1,1437,654
+ORD-2026-1159,2026-08-12,Advaith Pillai,LG 260L Double Door Refrigerator,Home Appliances,Mumbai,Maharashtra,West,2,51144,10039
+ORD-2026-1160,2026-08-12,Shruti Rao,Aashirvaad Shudh Chakki Atta (10kg),Grocery,Mumbai,Maharashtra,West,1,443,97
+ORD-2026-1177,2026-08-12,Diya Bhatia,Kent Grand RO Water Purifier 8L,Home Appliances,Mumbai,Maharashtra,West,4,60260,15155
+ORD-2026-1148,2026-08-13,Aayush Menon,Cadbury Celebrations Premium Box (500g),Grocery,Patna,Bihar,East,2,736,218
+ORD-2026-1174,2026-08-13,Sunil Sharma,boAt Rockerz 450 Bluetooth Headphone,Electronics,Jaipur,Rajasthan,North,4,5760,2183
+ORD-2026-1239,2026-08-13,Dhruv Bose,IFB 7kg Front Load Washing Machine,Home Appliances,Pune,Maharashtra,West,1,29791,5501
+ORD-2026-1253,2026-08-13,Kabir Sengupta,Apple iPhone 15 (128GB),Electronics,Jaipur,Rajasthan,North,1,70205,10965
+ORD-2026-1354,2026-08-13,Atharv Banerjee,Zebronics Soundbar 160W with Subwoofer,Electronics,Chennai,Tamil Nadu,South,1,4604,1367
+ORD-2026-1383,2026-08-13,Karan Malhotra,Tata Salt Vacuum Evaporated (1kg pk of 4),Grocery,Mumbai,Maharashtra,West,1,107,24
+ORD-2026-1135,2026-08-14,Deepak Kumar,Lakme Absolute Matte Melt Liquid Lip Color,Beauty,Kolkata,West Bengal,East,1,760,401
+ORD-2026-1268,2026-08-14,Kabir Sengupta,Noise ColorFit Pro 5 Smartwatch,Electronics,Bhubaneswar,Odisha,East,1,2996,910
+ORD-2026-1009,2026-08-16,Aayush Ghosh,Dabur 100% Pure Honey (1kg),Grocery,Bengaluru,Karnataka,South,2,838,234
+ORD-2026-1216,2026-08-16,Kabir Choudhury,Dabur 100% Pure Honey (1kg),Grocery,Indore,Madhya Pradesh,Central,4,1744,485
+ORD-2026-1306,2026-08-16,Ananya Kapoor,Realme Pad 2 11.5-inch Tablet,Electronics,Bhopal,Madhya Pradesh,Central,1,18582,3855
+ORD-2026-1352,2026-08-16,Sai Singh,WOW Skin Science Apple Cider Shampoo 300ml,Beauty,Kolkata,West Bengal,East,1,436,183
+ORD-2026-1368,2026-08-17,Aadhya Pawar,Realme Pad 2 11.5-inch Tablet,Electronics,Hyderabad,Telangana,South,1,18481,3733
+ORD-2026-1102,2026-08-18,Sai Singh,LG 260L Double Door Refrigerator,Home Appliances,Bengaluru,Karnataka,South,1,25625,5691
+ORD-2026-1262,2026-08-18,Shaurya Shetty,Allen Solly Men Formal Cotton Shirt,Fashion,Mumbai,Maharashtra,West,3,5142,2158
+ORD-2026-1381,2026-08-18,Shreya Mukherjee,Daawat Rozana Super Basmati Rice (5kg),Grocery,Kolkata,West Bengal,East,1,509,120
+ORD-2026-1346,2026-08-19,Ishaan Iyer,Puma Nitro Running Shoes,Fashion,Mumbai,Maharashtra,West,1,3960,1423
+ORD-2026-1016,2026-08-20,Atharv Banerjee,Men Slim Fit Cotton Kurta,Fashion,Ahmedabad,Gujarat,West,1,1336,573
+ORD-2026-1249,2026-08-20,Navya Goyal,W for Woman Floral Festive Anarkali,Fashion,Pune,Maharashtra,West,1,2456,1061
+ORD-2026-1436,2026-08-20,Karan Kulkarni,Lakme Absolute Matte Melt Liquid Lip Color,Beauty,Bengaluru,Karnataka,South,1,748,386
+ORD-2026-1069,2026-08-21,Manish Singh,Dabur 100% Pure Honey (1kg),Grocery,Bengaluru,Karnataka,South,4,1704,482
+ORD-2026-1279,2026-08-22,Saanvi Shah,Lakme Absolute Matte Melt Liquid Lip Color,Beauty,Bhopal,Madhya Pradesh,Central,2,1490,721
+ORD-2026-1288,2026-08-22,Navya Pawar,Nivea Soft Light Moisturizing Cream 300ml,Beauty,Bhubaneswar,Odisha,East,2,824,325
+ORD-2026-1062,2026-08-23,Priya Dutta,Men Slim Fit Cotton Kurta,Fashion,Mumbai,Maharashtra,West,1,1348,632
+ORD-2026-1152,2026-08-23,Sanjay Patel,Dell Inspiron 15 Core i5 Laptop,Electronics,Lucknow,Uttar Pradesh,North,2,107914,22403
+ORD-2026-1217,2026-08-23,Neha Banerjee,Allen Solly Men Formal Cotton Shirt,Fashion,Pune,Maharashtra,West,1,1701,639
+ORD-2026-1365,2026-08-24,Ishaan Iyer,Boldfit Resistance Bands Set (5 Tube Set),Sports,New Delhi,Delhi,North,1,1202,508
+ORD-2026-1013,2026-08-26,Tanvi Ghosh,Women Pure Silk Kanjeevaram Saree,Fashion,Pune,Maharashtra,West,1,4993,2001
+ORD-2026-1237,2026-08-26,Vivaan Verma,Nivea Soft Light Moisturizing Cream 300ml,Beauty,Hyderabad,Telangana,South,2,790,317
